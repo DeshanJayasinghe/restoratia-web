@@ -1,0 +1,12 @@
+{
+    "fine dining": {"name": "ẩm thực cao cấp"},
+    "chef special": {"name": "đặc biệt của đầu bếp"},
+    "seasonal menu": {"name": "thực đơn theo mùa"},
+    "wine pairing": {"name": "kết hợp rượu vang"},
+    "cooking tips": {"name": "mẹo nấu ăn"},
+    "restaurant events": {"name": "sự kiện nhà hàng"},
+    "local ingredients": {"name": "nguyên liệu địa phương"},
+    "signature dishes": {"name": "món ăn đặc trưng"},
+    "food culture": {"name": "văn hóa ẩm thực"},
+    "culinary art": {"name": "nghệ thuật ẩm thực"}
+}

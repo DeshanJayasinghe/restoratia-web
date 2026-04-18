@@ -1,0 +1,548 @@
+/***
+====================================================================
+  Banner Section (Standard Hero)
+====================================================================
+***/
+
+.banner-section.banner-standard-hero {
+    position: relative;
+    padding: 0 0;
+    background: var(--color-two);
+    border-bottom: none;
+}
+
+.banner-section .bottom-curve {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    display: block;
+    z-index: 1;
+}
+
+.banner-section .bottom-curve.curve-mobile {
+    display: none;
+}
+
+.banner-section.banner-section .banner-container {
+    position: relative;
+}
+
+.banner-section .banner-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner-section .slide-item {
+    position: relative;
+    width: 100%;
+    padding: 0px;
+    overflow: hidden;
+}
+
+.banner-section .slide-item:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.0);
+    z-index: 1;
+}
+
+.banner-section .slide-item .image-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    -ms-transform: scale(1.0);
+    transform: scale(1.0);
+    -webkit-transition: all 0ms linear 0ms;
+    -ms-transition: all 0ms linear 0ms;
+    -o-transition: all 0ms linear 0ms;
+    -moz-transition: all 0ms linear 0ms;
+    transition: all 0ms linear 0ms;
+}
+
+.banner-section .slide-item.swiper-slide-active .image-layer {
+    -ms-transform: scale(1.15);
+    transform: scale(1.15);
+    -webkit-transition: all 7000ms linear 0ms;
+    -ms-transition: all 7000ms linear 0ms;
+    -o-transition: all 7000ms linear 0ms;
+    -moz-transition: all 7000ms linear 0ms;
+    transition: all 7000ms linear 0ms;
+}
+
+.banner-section .slide-item .image-layer:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.banner-section .slide-item .content-box {
+    position: relative;
+    display: table;
+    vertical-align: middle;
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    height: 880px;
+    min-height: 100vh;
+    z-index: 10;
+}
+
+.banner-section .slide-item .content {
+    position: relative;
+    display: table-cell;
+    width: 100%;
+    vertical-align: middle;
+    z-index: 5;
+}
+
+.banner-section .slide-item .inner {
+    position: relative;
+    display: block;
+    max-width: 950px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    z-index: 5;
+}
+
+.banner-section .slide-item .subtitle {
+    position: relative;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--main-color);
+    font-size: 14px;
+    letter-spacing: 0.40em;
+    margin-bottom: 10px;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: translateY(30px);
+    -ms-transform: translateY(30px);
+    transform: translateY(30px);
+}
+
+.banner-section .swiper-slide-active .subtitle,
+.banner-section .swiper-slide-active .pattern-image {
+    opacity: 1;
+    visibility: visible;
+    -webkit-transform: translate(0);
+    -ms-transform: translate(0);
+    transform: translate(0);
+    -webkit-transition: all 1000ms ease 500ms;
+    -ms-transition: all 1000ms ease 500ms;
+    -o-transition: all 1000ms ease 500ms;
+    -moz-transition: all 1000ms ease 500ms;
+    transition: all 1000ms ease 500ms;
+}
+
+.banner-section .slide-item h1 {
+    position: relative;
+    font-size: 120px;
+    font-weight: 300;
+    text-transform: none;
+    line-height: 1.0em;
+    margin: 0px 0px;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: translateY(30px);
+    -ms-transform: translateY(30px);
+    transform: translateY(30px);
+}
+
+.banner-section .slide-item h1 span {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.banner-section .swiper-slide-active h1 {
+    opacity: 1;
+    visibility: visible;
+    -webkit-transform: translate(0);
+    -ms-transform: translate(0);
+    transform: translate(0);
+    -webkit-transition: all 1000ms ease 1000ms;
+    -ms-transition: all 1000ms ease 1000ms;
+    -o-transition: all 1000ms ease 1000ms;
+    -moz-transition: all 1000ms ease 1000ms;
+    transition: all 1000ms ease 1000ms;
+}
+
+.banner-section .slide-item .text {
+    position: relative;
+    display: block;
+    font-size: 20px;
+    margin-top: 30px;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: translateY(30px);
+    -ms-transform: translateY(30px);
+    transform: translateY(30px);
+}
+
+.banner-section .swiper-slide-active .text {
+    opacity: 1;
+    visibility: visible;
+    -webkit-transform: translate(0);
+    -ms-transform: translate(0);
+    transform: translate(0);
+    -webkit-transition: all 1000ms ease 1500ms;
+    -ms-transition: all 1000ms ease 1500ms;
+    -o-transition: all 1000ms ease 1500ms;
+    -moz-transition: all 1000ms ease 1500ms;
+    transition: all 1000ms ease 1500ms;
+}
+
+.banner-section .slide-item .links-box {
+    position: relative;
+    display: block;
+    padding-top: 40px;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: translateY(30px);
+    -ms-transform: translateY(30px);
+    transform: translateY(30px);
+}
+
+.banner-section .swiper-slide-active .links-box {
+    opacity: 1;
+    visibility: visible;
+    -webkit-transform: translate(0);
+    -ms-transform: translate(0);
+    transform: translate(0);
+    -webkit-transition: all 1000ms ease 2000ms;
+    -ms-transition: all 1000ms ease 2000ms;
+    -o-transition: all 1000ms ease 2000ms;
+    -moz-transition: all 1000ms ease 2000ms;
+    transition: all 1000ms ease 2000ms;
+}
+
+.banner-section .slide-item .links-box .link {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Navigation Buttons */
+.banner-section .swiper-button-next,
+.banner-section .swiper-button-prev {
+    position: absolute;
+    top: 50%;
+    margin-top: -16px;
+    display: inline-block;
+    vertical-align: top;
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 24px;
+    text-align: center;
+    background: transparent;
+    color: var(--main-color);
+    border-radius: 0%;
+    -webkit-transition: all 400ms ease;
+    -moz-transition: all 400ms ease;
+    -ms-transition: all 400ms ease;
+    -o-transition: all 400ms ease;
+    transition: all 400ms ease;
+}
+
+.banner-section .swiper-button-next span,
+.banner-section .swiper-button-prev span {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-section .swiper-button-next:after,
+.banner-section .swiper-button-prev:after {
+    display: none;
+}
+
+.banner-section .swiper-button-next:before,
+.banner-section .swiper-button-prev:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--white-color-opacity-three, rgba(255, 255, 255, 0.3));
+    border-radius: 100px;
+    -webkit-transition: all 400ms ease;
+    -moz-transition: all 400ms ease;
+    -ms-transition: all 400ms ease;
+    -o-transition: all 400ms ease;
+    transition: all 400ms ease;
+}
+
+.banner-section .swiper-button-next {
+    right: 80px;
+}
+
+.banner-section .swiper-button-prev {
+    left: 80px;
+}
+
+.banner-section .swiper-button-next:hover,
+.banner-section .swiper-button-prev:hover {
+    color: var(--black-color);
+}
+
+.banner-section .swiper-button-next:hover:before,
+.banner-section .swiper-button-prev:hover:before {
+    background: var(--main-color);
+}
+
+/* Explore Menu Badge */
+.banner-section .explore-menu-btn {
+    position: absolute;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    bottom: 0px;
+    width: 117px;
+    height: 170px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(../images/resource/menu-badge.png) no-repeat center center;
+    background-size: contain;
+    text-decoration: none;
+}
+
+.banner-section .explore-menu-btn .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 40px;
+    z-index: 1;
+}
+
+.banner-section .explore-menu-btn .icon img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    animation: bounce-down-delay 3s infinite ease-in-out;
+}
+
+@keyframes bounce-down-delay {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    10% {
+        transform: translateY(10px);
+        opacity: 0.6;
+    }
+    20% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Social Links */
+.banner-section .banner-social-list {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    z-index: 10;
+}
+
+.banner-social-list .line {
+    width: 1px;
+    height: 25px;
+    background-color: var(--white-color);
+}
+
+.banner-social-list .custom-ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 25px;
+}
+
+.banner-social-list .custom-ul li {
+    margin: 0;
+}
+
+.banner-social-list .custom-ul li a {
+    color: var(--white-color);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+}
+
+.banner-social-list .custom-ul li a:hover {
+    color: var(--main-color);
+}
+
+/* Call Section */
+.banner-section .banner-call {
+    position: absolute;
+    right: -50px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 90px;
+    z-index: 10;
+}
+
+.banner-call .line {
+    width: 1px;
+    height: 25px;
+    background-color: var(--white-color);
+}
+
+.banner-call .call-ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.banner-call .call-ul li {
+    transform: rotate(-90deg);
+    transform-origin: center center;
+    white-space: nowrap;
+}
+
+.banner-call .call-ul li a {
+    color: var(--white-color);
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.banner-call .call-ul li a:hover {
+    color: var(--main-color);
+}
+
+/* Responsive Styles */
+@media only screen and (max-width: 1400px) {
+    .banner-section .slide-item h1 {
+        font-size: 100px;
+    }
+
+    .banner-section .swiper-button-next {
+        right: 40px;
+    }
+
+    .banner-section .swiper-button-prev {
+        left: 40px;
+    }
+}
+
+@media only screen and (max-width: 1199px) {
+    .banner-section .slide-item h1 {
+        font-size: 80px;
+    }
+
+    .banner-section .slide-item .content-box {
+        height: 700px;
+    }
+
+    .banner-section .banner-social-list,
+    .banner-section .banner-call {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .banner-section .slide-item h1 {
+        font-size: 60px;
+    }
+
+    .banner-section .slide-item .text {
+        font-size: 18px;
+    }
+
+    .banner-section .slide-item .content-box {
+        height: 600px;
+        min-height: 600px;
+    }
+
+    .banner-section .swiper-button-next,
+    .banner-section .swiper-button-prev {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .banner-section .slide-item h1 {
+        font-size: 48px;
+    }
+
+    .banner-section .slide-item .subtitle {
+        font-size: 12px;
+        letter-spacing: 0.2em;
+    }
+
+    .banner-section .slide-item .text {
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    .banner-section .slide-item .content-box {
+        height: 500px;
+        min-height: 500px;
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .banner-section .explore-menu-btn {
+        width: 90px;
+        height: 130px;
+    }
+
+    .banner-section .bottom-curve {
+        display: none;
+    }
+
+    .banner-section .bottom-curve.curve-mobile {
+        display: block;
+        height: 80px;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    .banner-section .slide-item h1 {
+        font-size: 36px;
+    }
+
+    .banner-section .slide-item .inner {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+}

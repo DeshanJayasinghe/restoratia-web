@@ -1,0 +1,317 @@
+/***
+====================================================================
+  Hero Minimal Style (Style 1)
+====================================================================
+***/
+
+.banner-section-minimal {
+    .banner-container {
+        position: relative;
+        padding: 120px 0 80px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+    }
+
+    // Text content above slider
+    .banner-text-top {
+        text-align: center;
+        margin-bottom: 40px;
+
+        h1 {
+            margin-bottom: 15px;
+            font-size: 90px;
+            font-weight: 300;
+            line-height: 1.0em;
+            padding-bottom: 10px;
+        }
+
+        .text {
+            font-size: 20px;
+            line-height: 1.6;
+
+            .theme_color {
+                color: var(--main-color);
+                font-weight: 500;
+            }
+        }
+    }
+
+    // Contained slider with rounded border
+    .slider-contained {
+        border-radius: 500px;
+        overflow: hidden;
+        margin-top: 30px;
+        border: 12px solid var(--black-color-opacity, rgba(0, 0, 0, 0.1));
+        box-shadow: 0 0 0 1px var(--main-color);
+
+        .swiper-slide {
+            height: 450px;
+            position: relative;
+        }
+
+        .image-layer {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+        }
+
+        // Swiper navigation buttons
+        .swiper-button-next,
+        .swiper-button-prev {
+            position: absolute;
+            top: 50%;
+            margin-top: -22px;
+            width: 44px;
+            height: 44px;
+            line-height: 44px;
+            font-size: 24px;
+            text-align: center;
+            background: transparent;
+            color: var(--main-color);
+            border-radius: 50%;
+            transition: all 400ms ease;
+            z-index: 10;
+
+            &:after {
+                display: none;
+            }
+
+            span {
+                position: relative;
+                z-index: 1;
+            }
+
+            &:before {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                border: 1px solid var(--white-color-opacity-three, rgba(255, 255, 255, 0.3));
+                border-radius: 50%;
+                transition: all 400ms ease;
+            }
+
+            &:hover {
+                color: var(--black-color);
+
+                &:before {
+                    background: var(--main-color);
+                    border-color: var(--main-color);
+                }
+            }
+        }
+
+        .swiper-button-next {
+            right: 20px;
+        }
+
+        .swiper-button-prev {
+            left: 20px;
+        }
+    }
+
+    // Hero info section
+    .hero-info {
+        padding: 30px 0;
+
+        .top-bar-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            color: #ffffff;
+
+            .info-item {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                font-size: 14px;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+
+                .label {
+                    font-weight: 600;
+                    color: var(--main-color);
+                }
+            }
+
+            .contact-info-item {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                .icon {
+                    font-size: 18px;
+                    color: var(--main-color);
+                }
+
+                span {
+                    font-size: 14px;
+                    text-transform: uppercase;
+                    letter-spacing: 0.05em;
+                }
+            }
+
+            .separator {
+                width: 20px;
+                height: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                img {
+                    max-width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+
+    // Book button for minimal style
+    .book-btn {
+        position: absolute;
+        right: 50px;
+        bottom: 50px;
+        width: 117px;
+        height: 117px;
+        z-index: 10;
+        animation: pulse-animate 3s infinite;
+        transition: all 400ms ease;
+    }
+
+    .book-btn:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--main-color);
+        border-radius: 100%;
+        animation: bubble-animation 4s infinite;
+    }
+
+    .book-btn .icon {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+    }
+
+    .book-btn .icon img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    // Responsive styles
+    @media only screen and (max-width: 1199px) {
+        .banner-text-top h1 {
+            font-size: 70px;
+        }
+
+        .slider-contained {
+            .swiper-slide {
+                height: 400px;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 991px) {
+        .banner-container {
+            padding: 100px 0 60px;
+        }
+
+        .banner-text-top h1 {
+            font-size: 56px;
+        }
+
+        .slider-contained {
+            margin-top: 20px;
+            border-width: 8px;
+
+            .swiper-slide {
+                height: 350px;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .banner-text-top {
+            margin-bottom: 30px;
+
+            h1 {
+                font-size: 42px;
+            }
+
+            .text {
+                font-size: 18px;
+            }
+        }
+
+        .slider-contained {
+            border-radius: 200px;
+            border-width: 6px;
+
+            .swiper-slide {
+                height: 280px;
+            }
+        }
+
+        .hero-info .top-bar-content {
+            flex-direction: column;
+
+            .separator {
+                display: none;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 575px) {
+        .banner-text-top h1 {
+            font-size: 32px;
+        }
+
+        .slider-contained {
+            .swiper-slide {
+                height: 220px;
+            }
+        }
+    }
+}
+
+// Animation keyframes for book button
+@keyframes pulse-animate {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes bubble-animation {
+    0% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 0.3;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+}

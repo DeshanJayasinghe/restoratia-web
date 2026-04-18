@@ -1,0 +1,6 @@
+{
+    "Appetizers": {"name": "Başlangıçlar", "description": "Yemeğinize lezzetli başlangıçlarımızla başlayın"},
+    "Main Dishes": {"name": "Ana Yemekler", "description": "En kaliteli malzemelerle hazırlanan imza ana yemeklerimiz"},
+    "Desserts": {"name": "Tatlılar", "description": "Mükemmel yemeğiniz için tatlı son"},
+    "Beverages": {"name": "İçecekler", "description": "Ferahlatıcı içecekler ve kaliteli şaraplar"}
+}

@@ -1,0 +1,6 @@
+{
+    "Master Chef Lorenzo": {"name": "Usta Şef Lorenzo", "title": "Baş Şef", "bio": "25 yılı aşkın mutfak uzmanlığıyla Şef Lorenzo, geleneksel İtalyan mutfağı ile modern pişirme tekniklerini mükemmel bir şekilde birleştiriyor. Taze, yerel malzemelere olan tutkusu her yemekte kendini gösteriyor."},
+    "Chef Isabella Martinez": {"name": "Şef Isabella Martinez", "title": "Pastacı Şef", "bio": "Ödüllü pastacı şef Isabella, görsel olarak çarpıcı ve lezzetli unutulmaz tatlılar yaratıyor. Geleneksel tatlılara yenilikçi yaklaşımı, ona mutfak dünyasında tanınırlık kazandırdı."},
+    "Chef James Chen": {"name": "Şef James Chen", "title": "Sous Şef", "bio": "Şef James, Asya füzyon uzmanlığını mutfağımıza taşıyarak şaşırtan ve keyif veren benzersiz lezzet kombinasyonları yaratıyor. Detaylara gösterdiği özen ve yenilikçi sunum teknikleri her yemeği bir sanat eserine dönüştürüyor."},
+    "Chef Sophie Dubois": {"name": "Şef Sophie Dubois", "title": "Fransız Mutfağı Baş Şefi", "bio": "Paris'in en iyi mutfaklarında eğitim almış Şef Sophie, otantik Fransız mutfak geleneklerini restoranımıza taşıyor. Klasik tekniklere ve mevsimsel malzemelere hakimiyeti unutulmaz yemek deneyimleri yaratıyor."}
+}

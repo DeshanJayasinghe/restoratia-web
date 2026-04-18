@@ -1,0 +1,34 @@
+{
+    "main-menu": {
+        "name": "Menu Utama",
+        "items": {
+            "Home": "Beranda",
+            "Main Homepage": "Beranda Utama",
+            "Standard Hero": "Hero Standar",
+            "Video Hero": "Hero Video",
+            "Category Hero": "Hero Kategori",
+            "Rolling Images Hero": "Hero Gambar Bergulir",
+            "Menu": "Menu",
+            "Menu Style 1": "Gaya Menu 1",
+            "Menu Style 2": "Gaya Menu 2",
+            "Menu Style 3": "Gaya Menu 3",
+            "Menu Style 4": "Gaya Menu 4",
+            "Menu Style 5": "Gaya Menu 5",
+            "Menu Style 6": "Gaya Menu 6",
+            "Our Chefs": "Chef Kami",
+            "Pages": "Halaman",
+            "About Us": "Tentang Kami",
+            "Reservation Style 1": "Gaya Reservasi 1",
+            "Reservation Style 2": "Gaya Reservasi 2",
+            "Reservation Style 3": "Gaya Reservasi 3",
+            "Blog": "Blog",
+            "Blog Single": "Artikel Blog",
+            "Testimonials": "Testimoni",
+            "Photo Gallery": "Galeri Foto",
+            "Gallery Single": "Galeri",
+            "Privacy Policy": "Kebijakan Privasi",
+            "Terms of Service": "Syarat Layanan",
+            "Contact": "Kontak"
+        }
+    }
+}

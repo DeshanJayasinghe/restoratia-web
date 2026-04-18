@@ -1,0 +1,6 @@
+{
+    "Appetizers": {"name": "Khai vị", "description": "Bắt đầu bữa ăn với các món khai vị ngon miệng"},
+    "Main Dishes": {"name": "Món chính", "description": "Các món chính đặc trưng được chế biến từ nguyên liệu tốt nhất"},
+    "Desserts": {"name": "Tráng miệng", "description": "Kết thúc ngọt ngào cho bữa ăn hoàn hảo"},
+    "Beverages": {"name": "Đồ uống", "description": "Đồ uống giải khát và rượu vang hảo hạng"}
+}

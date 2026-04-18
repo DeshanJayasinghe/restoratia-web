@@ -1,0 +1,111 @@
+.special-dish-slider {
+    .inner {
+        background: url(../images/resource/pattern-dark.png) repeat;
+        padding: 100px 0;
+    }
+
+    .dish-gallery-slider {
+        .offer-block-two {
+            max-width: 350px;
+            width: auto;
+            margin: 0 auto;
+
+            &.margin-top {
+                margin-top: 60px;
+
+                @media only screen and (max-width: 767px) {
+                    margin-top: 30px;
+                }
+
+                @media only screen and (max-width: 575px) {
+                    margin-top: 0;
+                }
+            }
+
+            .inner-box {
+                position: relative;
+                display: block;
+                text-align: center;
+                border-radius: unset;
+                border: none;
+                padding: 0;
+
+                .image {
+                    position: relative;
+                    display: block;
+                    overflow: hidden;
+                    margin-bottom: 25px;
+
+                    img {
+                        position: relative;
+                        display: block;
+                        width: 100%;
+                        -webkit-transition: all 500ms ease;
+                        -ms-transition: all 500ms ease;
+                        -o-transition: all 500ms ease;
+                        -moz-transition: all 500ms ease;
+                    }
+                }
+            }
+        }
+
+        .owl-dots {
+            text-align: center;
+            padding-top: 30px;
+
+            .owl-dot {
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: var(--white-color-opacity-three);
+                margin: 0 5px;
+                transition: all 0.3s ease;
+
+                &.active {
+                    background: var(--main-color);
+                    width: 30px;
+                    border-radius: 5px;
+                }
+            }
+        }
+    }
+
+    .title-wrapper {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translate(50%, -50%) rotate(-90deg);
+        transform-origin: center center;
+        z-index: 100;
+
+        @media only screen and (max-width: 991px) {
+            display: none;
+        }
+    }
+
+    .special-title {
+        background: var(--color-two);
+        border: solid 1px var(--white-color-opacity-three);
+        padding: 0 30px;
+        margin: 0;
+
+        h2 {
+            font-size: 60px;
+            padding-bottom: 10px;
+        }
+    }
+
+    .title-box.onlyfor-sm {
+        display: none;
+
+        @media only screen and (max-width: 991px) {
+            display: block;
+            margin-bottom: 40px;
+        }
+    }
+
+    .special-offer {
+        background: none;
+    }
+}
+

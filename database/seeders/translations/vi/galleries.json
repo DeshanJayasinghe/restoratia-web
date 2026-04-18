@@ -1,0 +1,8 @@
+{
+    "Restaurant Gallery": {"name": "Bộ sưu tập nhà hàng", "description": "Hình ảnh nhà hàng, món ăn và không gian"},
+    "Food Gallery": {"name": "Bộ sưu tập món ăn", "description": "Các món ăn ngon từ thực đơn"},
+    "Featured Gallery": {"name": "Bộ sưu tập nổi bật", "description": "Những khoảnh khắc đẹp nhất"},
+    "Special Events": {"name": "Sự kiện đặc biệt", "description": "Lễ kỷ niệm và dịp đặc biệt tại nhà hàng"},
+    "Our Chef Team": {"name": "Đội ngũ đầu bếp", "description": "Gặp gỡ các chuyên gia ẩm thực tài năng"},
+    "Restaurant Ambiance": {"name": "Không gian nhà hàng", "description": "Trải nghiệm bầu không khí phòng ăn"}
+}

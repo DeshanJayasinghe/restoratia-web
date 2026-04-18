@@ -1,0 +1,7 @@
+{
+    "Food & Cuisine": {"name": "Yemek & Mutfak", "description": "Mutfak yaratımlarımızı ve yemek deneyimlerimizi keşfedin"},
+    "Chef's Corner": {"name": "Şefin Köşesi", "description": "Mutfağımızdan içgörüler ve hikayeler"},
+    "Wine & Beverages": {"name": "Şarap & İçecekler", "description": "Şarap eşleştirme ve içecek önerileri"},
+    "Events & News": {"name": "Etkinlikler & Haberler", "description": "Restoran etkinlikleri ve son güncellemeler"},
+    "Recipes & Tips": {"name": "Tarifler & İpuçları", "description": "Pişirme ipuçları ve imza tarifler"}
+}

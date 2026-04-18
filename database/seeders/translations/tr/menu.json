@@ -1,0 +1,34 @@
+{
+    "main-menu": {
+        "name": "Ana Menü",
+        "items": {
+            "Home": "Ana Sayfa",
+            "Main Homepage": "Ana Sayfa",
+            "Standard Hero": "Standart Hero",
+            "Video Hero": "Video Hero",
+            "Category Hero": "Kategori Hero",
+            "Rolling Images Hero": "Kayan Görseller Hero",
+            "Menu": "Menü",
+            "Menu Style 1": "Menü Stili 1",
+            "Menu Style 2": "Menü Stili 2",
+            "Menu Style 3": "Menü Stili 3",
+            "Menu Style 4": "Menü Stili 4",
+            "Menu Style 5": "Menü Stili 5",
+            "Menu Style 6": "Menü Stili 6",
+            "Our Chefs": "Şeflerimiz",
+            "Pages": "Sayfalar",
+            "About Us": "Hakkımızda",
+            "Reservation Style 1": "Rezervasyon Stili 1",
+            "Reservation Style 2": "Rezervasyon Stili 2",
+            "Reservation Style 3": "Rezervasyon Stili 3",
+            "Blog": "Blog",
+            "Blog Single": "Blog Yazısı",
+            "Testimonials": "Müşteri Yorumları",
+            "Photo Gallery": "Fotoğraf Galerisi",
+            "Gallery Single": "Galeri",
+            "Privacy Policy": "Gizlilik Politikası",
+            "Terms of Service": "Hizmet Şartları",
+            "Contact": "İletişim"
+        }
+    }
+}

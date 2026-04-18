@@ -1,0 +1,50 @@
+.image-gallery-style-2 {
+    &.image-gallery {
+        padding: 100px 0;
+
+        .image-gallery-slider {
+            position: static;
+            margin: 0;
+
+            .gallery-block {
+                padding: 0;
+
+                .image {
+                    border-radius: 0;
+                    margin: 0;
+                    min-width: 0;
+                    display: inline;
+                    text-align: unset;
+                }
+            }
+        }
+
+        .owl-nav {
+            .owl-prev {
+                left: 15px;
+            }
+
+            .owl-next {
+                right: 60px;
+            }
+
+            .owl-next, .owl-prev {
+                display: inline-block;
+                vertical-align: top;
+                width: 44px;
+                height: 44px;
+                line-height: 44px;
+                font-size: 24px;
+                text-align: center;
+                background: transparent !important;
+                color: var(--main-color);
+                border-radius: 0%;
+                -webkit-transition: all 400ms ease;
+                -moz-transition: all 400ms ease;
+                -ms-transition: all 400ms ease;
+                -o-transition: all 400ms ease;
+                transition: all 400ms ease;
+            }
+        }
+    }
+}

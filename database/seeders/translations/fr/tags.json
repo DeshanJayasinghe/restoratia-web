@@ -1,0 +1,12 @@
+{
+    "fine dining": {"name": "gastronomie"},
+    "chef special": {"name": "spécial du chef"},
+    "seasonal menu": {"name": "menu saisonnier"},
+    "wine pairing": {"name": "accord mets-vins"},
+    "cooking tips": {"name": "conseils de cuisine"},
+    "restaurant events": {"name": "événements du restaurant"},
+    "local ingredients": {"name": "ingrédients locaux"},
+    "signature dishes": {"name": "plats signature"},
+    "food culture": {"name": "culture culinaire"},
+    "culinary art": {"name": "art culinaire"}
+}

@@ -1,0 +1,8 @@
+{
+    "Restaurant Gallery": {"name": "معرض المطعم", "description": "صور من مطعمنا وطعامنا وأجوائنا"},
+    "Food Gallery": {"name": "معرض الطعام", "description": "أطباق لذيذة من قائمتنا"},
+    "Featured Gallery": {"name": "المعرض المميز", "description": "أفضل لحظاتنا الملتقطة"},
+    "Special Events": {"name": "فعاليات خاصة", "description": "احتفالات ومناسبات خاصة في مطعمنا"},
+    "Our Chef Team": {"name": "فريق الطهاة", "description": "تعرف على محترفي الطهي الموهوبين لدينا"},
+    "Restaurant Ambiance": {"name": "أجواء المطعم", "description": "استمتع بأجواء فضاءات تناول الطعام لدينا"}
+}

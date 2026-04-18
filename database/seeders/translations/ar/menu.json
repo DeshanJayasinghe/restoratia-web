@@ -1,0 +1,34 @@
+{
+    "main-menu": {
+        "name": "القائمة الرئيسية",
+        "items": {
+            "Home": "الرئيسية",
+            "Main Homepage": "الصفحة الرئيسية",
+            "Standard Hero": "البطل القياسي",
+            "Video Hero": "بطل الفيديو",
+            "Category Hero": "بطل الفئات",
+            "Rolling Images Hero": "بطل الصور المتحركة",
+            "Menu": "القائمة",
+            "Menu Style 1": "نمط القائمة 1",
+            "Menu Style 2": "نمط القائمة 2",
+            "Menu Style 3": "نمط القائمة 3",
+            "Menu Style 4": "نمط القائمة 4",
+            "Menu Style 5": "نمط القائمة 5",
+            "Menu Style 6": "نمط القائمة 6",
+            "Our Chefs": "طهاتنا",
+            "Pages": "الصفحات",
+            "About Us": "من نحن",
+            "Reservation Style 1": "نمط الحجز 1",
+            "Reservation Style 2": "نمط الحجز 2",
+            "Reservation Style 3": "نمط الحجز 3",
+            "Blog": "المدونة",
+            "Blog Single": "مقال المدونة",
+            "Testimonials": "شهادات العملاء",
+            "Photo Gallery": "معرض الصور",
+            "Gallery Single": "معرض فردي",
+            "Privacy Policy": "سياسة الخصوصية",
+            "Terms of Service": "شروط الخدمة",
+            "Contact": "اتصل بنا"
+        }
+    }
+}

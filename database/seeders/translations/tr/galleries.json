@@ -1,0 +1,8 @@
+{
+    "Restaurant Gallery": {"name": "Restoran Galerisi", "description": "Restoranımız, yemeklerimiz ve ambiyansımızın fotoğrafları"},
+    "Food Gallery": {"name": "Yemek Galerisi", "description": "Menümüzden lezzetli yemekler"},
+    "Featured Gallery": {"name": "Öne Çıkan Galeri", "description": "En iyi anlarımız"},
+    "Special Events": {"name": "Özel Etkinlikler", "description": "Restoranımızdaki kutlamalar ve özel günler"},
+    "Our Chef Team": {"name": "Şef Ekibimiz", "description": "Yetenekli mutfak profesyonellerimizle tanışın"},
+    "Restaurant Ambiance": {"name": "Restoran Ambiyansı", "description": "Yemek alanlarımızın atmosferini deneyimleyin"}
+}

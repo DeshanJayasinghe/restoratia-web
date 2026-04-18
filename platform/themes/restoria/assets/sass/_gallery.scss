@@ -1,0 +1,450 @@
+/***
+====================================================================
+  Gallery Section Styles
+====================================================================
+***/
+
+// Style 1 - Grid Layout
+.gallery-section {
+    position: relative;
+    padding: 120px 0 100px;
+
+    .gallery-block {
+        margin-bottom: 30px;
+    }
+
+    .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        cursor: pointer;
+
+        .gallery-image {
+            position: relative;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: auto;
+                transition: transform 0.5s ease;
+            }
+
+            .gallery-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.7);
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                .gallery-content {
+                    text-align: center;
+                    color: #fff;
+                    transform: translateY(20px);
+                    transition: transform 0.3s ease;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    height: 100%;
+                    width: 100%;
+
+                    .gallery-name-backdrop {
+
+                        .gallery-name {
+                            margin: 0;
+                            font-size: 20px;
+                        }
+                    }
+
+                    .icon {
+                        font-size: 36px;
+                        color: var(--main-color);
+                    }
+                }
+            }
+
+            &:hover {
+                img {
+                    transform: scale(1.1);
+                }
+
+                .gallery-overlay {
+                    opacity: 1;
+
+                    .gallery-content {
+                        transform: translateY(0);
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Style 2 - Carousel Style
+.image-gallery {
+    position: relative;
+    padding: 120px 0 100px;
+
+    .carousel-box {
+        position: relative;
+    }
+
+    .image-gallery-slider {
+        position: relative;
+        margin: 0 -15px;
+
+        .gallery-block {
+            padding: 0 15px;
+
+            .image {
+                position: relative;
+                overflow: hidden;
+                border-radius: 8px;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    transition: transform 0.5s ease;
+                }
+
+                .gallery-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0, 0, 0, 0.7);
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    transform: scale(1.05);
+
+                    .gallery-content {
+                        text-align: center;
+                        color: #fff;
+                        transform: translateY(20px);
+                        transition: transform 0.3s ease;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        height: 100%;
+                        width: 100%;
+
+                        .gallery-name-backdrop {
+
+                            .gallery-name {
+                                margin: 0;
+                                font-size: 20px;
+                            }
+                        }
+                    }
+                }
+
+                &:hover {
+                    img {
+                        transform: scale(1.05);
+                    }
+
+                    .gallery-overlay {
+                        opacity: 1;
+
+                        .gallery-content {
+                            transform: translateY(0);
+                        }
+                    }
+                }
+            }
+        }
+
+        .owl-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            pointer-events: none;
+
+            .owl-prev,
+            .owl-next {
+                position: absolute;
+                width: 50px;
+                height: 50px;
+                background: var(--main-color);
+                color: #fff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                pointer-events: all;
+                transition: all 0.3s ease;
+                font-size: 18px;
+
+                &:hover {
+                    background: var(--color-one);
+                }
+            }
+
+            .owl-prev {
+                left: -60px;
+            }
+
+            .owl-next {
+                right: -60px;
+            }
+        }
+    }
+
+    @media (max-width: 1199px) {
+        .image-gallery-slider .owl-nav {
+            .owl-prev {
+                left: 10px;
+            }
+
+            .owl-next {
+                right: 10px;
+            }
+        }
+    }
+}
+
+// Style 3 - Masonry Grid
+.gallery-page {
+    position: relative;
+    padding: 120px 0 100px;
+
+    .masonry {
+        margin: 0 -15px;
+
+        .masonry-item {
+            padding: 15px;
+            width: 33.333%;
+
+            &.masonry-item-small {
+                width: 25%;
+            }
+
+            &.masonry-item-medium {
+                width: 33.333%;
+            }
+
+            &.masonry-item-large {
+                width: 41.666%;
+            }
+
+            .image-box {
+                position: relative;
+                overflow: hidden;
+                border-radius: 8px;
+
+                figure {
+                    position: relative;
+                    margin: 0;
+                    overflow: hidden;
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        display: block;
+                        transition: transform 0.5s ease;
+                    }
+
+                    .overlay-box {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: rgba(0, 0, 0, 0.7);
+                        opacity: 0;
+                        transition: opacity 0.3s ease;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        .icon {
+                            font-size: 36px;
+                            color: var(--main-color);
+                            transform: scale(0);
+                            transition: transform 0.3s ease;
+                        }
+                    }
+
+                    &:hover {
+                        img {
+                            transform: scale(1.1);
+                        }
+
+                        .overlay-box {
+                            opacity: 1;
+
+                            .icon {
+                                transform: scale(1);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 991px) {
+            .masonry-item {
+                width: 50% !important;
+
+                &.masonry-item-small,
+                &.masonry-item-medium,
+                &.masonry-item-large {
+                    width: 50% !important;
+                }
+            }
+        }
+
+        @media (max-width: 575px) {
+            .masonry-item {
+                width: 100% !important;
+
+                &.masonry-item-small,
+                &.masonry-item-medium,
+                &.masonry-item-large {
+                    width: 100% !important;
+                }
+            }
+        }
+    }
+}
+
+// Style 4 - Instagram Style
+.instagram-section {
+    position: relative;
+    padding: 120px 0 0;
+
+    .instagram-handle {
+        margin-top: 20px;
+
+        a {
+            color: var(--main-color);
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.3s ease;
+
+            i {
+                margin-right: 8px;
+                font-size: 20px;
+            }
+
+            &:hover {
+                color: var(--color-one);
+            }
+        }
+    }
+
+    .instagram-gallery {
+        margin-top: 50px;
+        overflow: hidden;
+
+        .instagram-row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -2px;
+
+            .instagram-item {
+                width: 12.5%;
+                padding: 2px;
+
+                .inner-box {
+                    position: relative;
+                    overflow: hidden;
+
+                    .image {
+                        position: relative;
+                        overflow: hidden;
+                        padding-bottom: 100%;
+
+                        img {
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                            transition: transform 0.5s ease;
+                        }
+
+                        .overlay {
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            background: linear-gradient(135deg, rgba(64, 93, 230, 0.8), rgba(131, 58, 180, 0.8), rgba(253, 29, 29, 0.8));
+                            opacity: 0;
+                            transition: opacity 0.3s ease;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+
+                            .overlay-inner {
+                                text-align: center;
+
+                                .icons {
+                                    font-size: 32px;
+                                    color: #fff;
+                                    margin-bottom: 10px;
+                                }
+
+                                .caption {
+                                    color: #fff;
+                                    font-size: 14px;
+                                    font-weight: 500;
+                                    padding: 0 10px;
+                                }
+                            }
+                        }
+
+                        &:hover {
+                            img {
+                                transform: scale(1.1);
+                            }
+
+                            .overlay {
+                                opacity: 1;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 1199px) {
+            .instagram-row .instagram-item {
+                width: 16.666%;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .instagram-row .instagram-item {
+                width: 20%;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .instagram-row .instagram-item {
+                width: 25%;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .instagram-row .instagram-item {
+                width: 33.333%;
+            }
+        }
+    }
+}

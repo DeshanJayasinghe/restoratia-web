@@ -1,0 +1,7 @@
+{
+    "Food & Cuisine": {"name": "Cuisine & Gastronomie", "description": "Explorer nos créations culinaires et expériences gastronomiques"},
+    "Chef's Corner": {"name": "Le coin du Chef", "description": "Perspectives et histoires de notre cuisine"},
+    "Wine & Beverages": {"name": "Vins & Boissons", "description": "Accords mets-vins et recommandations de boissons"},
+    "Events & News": {"name": "Événements & Actualités", "description": "Événements du restaurant et dernières nouvelles"},
+    "Recipes & Tips": {"name": "Recettes & Conseils", "description": "Conseils de cuisine et recettes signature"}
+}

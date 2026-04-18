@@ -1,0 +1,12 @@
+{
+    "fine dining": {"name": "المطاعم الراقية"},
+    "chef special": {"name": "خاص الشيف"},
+    "seasonal menu": {"name": "قائمة موسمية"},
+    "wine pairing": {"name": "إقران النبيذ"},
+    "cooking tips": {"name": "نصائح الطبخ"},
+    "restaurant events": {"name": "فعاليات المطعم"},
+    "local ingredients": {"name": "مكونات محلية"},
+    "signature dishes": {"name": "أطباق مميزة"},
+    "food culture": {"name": "ثقافة الطعام"},
+    "culinary art": {"name": "فن الطهي"}
+}

@@ -1,0 +1,34 @@
+{
+    "main-menu": {
+        "name": "Menu chính",
+        "items": {
+            "Home": "Trang chủ",
+            "Main Homepage": "Trang chủ chính",
+            "Standard Hero": "Hero tiêu chuẩn",
+            "Video Hero": "Hero video",
+            "Category Hero": "Hero danh mục",
+            "Rolling Images Hero": "Hero hình ảnh cuộn",
+            "Menu": "Thực đơn",
+            "Menu Style 1": "Kiểu thực đơn 1",
+            "Menu Style 2": "Kiểu thực đơn 2",
+            "Menu Style 3": "Kiểu thực đơn 3",
+            "Menu Style 4": "Kiểu thực đơn 4",
+            "Menu Style 5": "Kiểu thực đơn 5",
+            "Menu Style 6": "Kiểu thực đơn 6",
+            "Our Chefs": "Đầu bếp của chúng tôi",
+            "Pages": "Trang",
+            "About Us": "Về chúng tôi",
+            "Reservation Style 1": "Kiểu đặt bàn 1",
+            "Reservation Style 2": "Kiểu đặt bàn 2",
+            "Reservation Style 3": "Kiểu đặt bàn 3",
+            "Blog": "Blog",
+            "Blog Single": "Bài viết Blog",
+            "Testimonials": "Nhận xét",
+            "Photo Gallery": "Thư viện ảnh",
+            "Gallery Single": "Bộ sưu tập",
+            "Privacy Policy": "Chính sách bảo mật",
+            "Terms of Service": "Điều khoản dịch vụ",
+            "Contact": "Liên hệ"
+        }
+    }
+}

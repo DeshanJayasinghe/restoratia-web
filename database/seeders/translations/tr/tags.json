@@ -1,0 +1,12 @@
+{
+    "fine dining": {"name": "lüks yemek"},
+    "chef special": {"name": "şef özel"},
+    "seasonal menu": {"name": "mevsimsel menü"},
+    "wine pairing": {"name": "şarap eşleştirme"},
+    "cooking tips": {"name": "pişirme ipuçları"},
+    "restaurant events": {"name": "restoran etkinlikleri"},
+    "local ingredients": {"name": "yerel malzemeler"},
+    "signature dishes": {"name": "imza yemekler"},
+    "food culture": {"name": "yemek kültürü"},
+    "culinary art": {"name": "mutfak sanatı"}
+}

@@ -1,0 +1,7 @@
+{
+    "Food & Cuisine": {"name": "Makanan & Kuliner", "description": "Menjelajahi kreasi kuliner dan pengalaman bersantap kami"},
+    "Chef's Corner": {"name": "Sudut Chef", "description": "Wawasan dan cerita dari dapur kami"},
+    "Wine & Beverages": {"name": "Anggur & Minuman", "description": "Rekomendasi paduan anggur dan minuman"},
+    "Events & News": {"name": "Acara & Berita", "description": "Acara restoran dan pembaruan terbaru"},
+    "Recipes & Tips": {"name": "Resep & Tips", "description": "Tips memasak dan resep khas"}
+}

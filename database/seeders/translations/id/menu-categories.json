@@ -1,0 +1,6 @@
+{
+    "Appetizers": {"name": "Hidangan Pembuka", "description": "Mulai santapan Anda dengan hidangan pembuka lezat kami"},
+    "Main Dishes": {"name": "Hidangan Utama", "description": "Hidangan utama khas kami yang disiapkan dengan bahan terbaik"},
+    "Desserts": {"name": "Hidangan Penutup", "description": "Penutup manis untuk santapan sempurna Anda"},
+    "Beverages": {"name": "Minuman", "description": "Minuman menyegarkan dan anggur pilihan"}
+}

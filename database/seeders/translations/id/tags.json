@@ -1,0 +1,12 @@
+{
+    "fine dining": {"name": "restoran mewah"},
+    "chef special": {"name": "spesial chef"},
+    "seasonal menu": {"name": "menu musiman"},
+    "wine pairing": {"name": "paduan anggur"},
+    "cooking tips": {"name": "tips memasak"},
+    "restaurant events": {"name": "acara restoran"},
+    "local ingredients": {"name": "bahan lokal"},
+    "signature dishes": {"name": "hidangan khas"},
+    "food culture": {"name": "budaya makanan"},
+    "culinary art": {"name": "seni kuliner"}
+}

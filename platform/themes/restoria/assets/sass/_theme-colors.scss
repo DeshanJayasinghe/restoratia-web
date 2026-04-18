@@ -1,0 +1,455 @@
+// Theme Color Variables Application
+// This file applies the theme color options throughout the theme
+// Using CSS custom properties for dynamic theming
+
+// Base color applications
+body {
+    color: var(--text-color);
+    background-color: var(--body-background-color, #fff);
+}
+
+// Typography colors
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    color: var(--heading-color);
+}
+
+// Link styles with better accessibility
+a {
+    color: var(--link-color);
+    transition: color var(--transition-base, 300ms ease);
+
+    &:hover,
+    &:focus {
+        color: var(--link-hover-color);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--primary-color);
+        outline-offset: 2px;
+    }
+}
+
+// Header
+.main-header {
+    background-color: var(--header-background-color);
+    color: var(--header-text-color);
+
+    .header-top {
+        background-color: var(--secondary-color);
+        color: var(--footer-text-color);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+        a {
+            color: var(--footer-text-color);
+
+            &:hover {
+                color: var(--primary-color);
+            }
+        }
+    }
+
+    .header-upper {
+        background-color: var(--header-background-color);
+
+        .main-menu {
+            .navigation {
+                > li {
+                    > a {
+                        color: var(--menu-text-color);
+
+                        &:hover,
+                        &:focus {
+                            color: var(--menu-hover-color);
+                        }
+                    }
+
+                    &.current > a,
+                    &.current-menu-item > a {
+                        color: var(--menu-hover-color);
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Footer with scoped styles
+.main-footer {
+    background-color: var(--footer-background-color);
+    color: var(--footer-text-color);
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: var(--button-text-color);
+    }
+
+    p,
+    span,
+    li,
+    div {
+        color: var(--footer-text-color);
+    }
+
+    .info-col {
+        .info {
+            li {
+                color: var(--footer-text-color);
+
+                a {
+                    color: var(--footer-link-color);
+                    transition: color var(--transition-base, 300ms ease);
+
+                    &:hover {
+                        color: var(--footer-link-hover-color);
+                    }
+                }
+            }
+        }
+
+        .content {
+            color: var(--footer-text-color);
+        }
+
+        .newsletter {
+            .text {
+                color: var(--footer-text-muted-color);
+            }
+        }
+    }
+
+    .footer-col {
+        color: var(--footer-text-color);
+
+        .footer-widget {
+            color: var(--footer-text-color);
+
+            ul li {
+                color: var(--footer-text-color);
+
+                a {
+                    color: var(--footer-link-color);
+                    transition: color var(--transition-base, 300ms ease);
+
+                    &:hover {
+                        color: var(--footer-link-hover-color);
+                    }
+                }
+            }
+        }
+    }
+
+    a {
+        color: var(--footer-link-color);
+        transition: color var(--transition-base, 300ms ease);
+
+        &:hover {
+            color: var(--footer-link-hover-color);
+        }
+    }
+
+    .footer-bottom {
+        background-color: rgba(0, 0, 0, 0.3);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+        .copyright {
+            color: var(--footer-text-color);
+        }
+    }
+
+    .bottom_footer {
+        p {
+            color: var(--footer-text-color);
+        }
+
+        .copyright {
+            color: var(--footer-text-color);
+        }
+
+        .social_media {
+            li a {
+                color: var(--footer-link-color) !important;
+
+                &:hover {
+                    color: var(--footer-link-hover-color) !important;
+                }
+            }
+        }
+    }
+}
+
+// Forms
+.form-control,
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+input[type='password'],
+input[type='search'],
+textarea,
+select {
+    border-color: var(--border-color);
+    color: var(--text-color);
+
+    &:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb), 0.25);
+    }
+
+    &::placeholder {
+        color: var(--text-color);
+        opacity: 0.6;
+    }
+}
+
+// Tables
+table {
+    border-color: var(--border-color);
+
+    th {
+        background-color: var(--secondary-color);
+        color: var(--button-text-color);
+        border-color: var(--border-color);
+    }
+
+    td {
+        border-color: var(--border-color);
+    }
+
+    tbody tr:hover {
+        background-color: rgba(var(--primary-color-rgb), 0.05);
+    }
+}
+
+// Borders
+.border,
+.border-top,
+.border-right,
+.border-bottom,
+.border-left {
+    border-color: var(--border-color) !important;
+}
+
+// Sections
+.section {
+    &.alternate {
+        background-color: rgba(var(--primary-color-rgb), 0.05);
+    }
+}
+
+// Special Elements
+.inner-banner {
+    .bg-gradient {
+        background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    }
+}
+
+// Preloader
+.preloader {
+    background-color: var(--secondary-color);
+
+    .spinner {
+        border-color: var(--primary-color);
+        border-top-color: transparent;
+    }
+}
+
+// Scroll to top
+.scroll-to-top {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+
+    &:hover {
+        background-color: var(--button-hover-background-color);
+    }
+}
+
+// Pagination
+.pagination {
+    .page-link {
+        color: var(--text-color);
+        border-color: var(--border-color);
+
+        &:hover {
+            color: var(--primary-color);
+            background-color: rgba(var(--primary-color-rgb), 0.1);
+            border-color: var(--primary-color);
+        }
+    }
+
+    .page-item {
+        &.active .page-link {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: var(--button-text-color);
+        }
+
+        &.disabled .page-link {
+            color: var(--text-color);
+            opacity: 0.5;
+        }
+    }
+}
+
+// Badges
+.badge {
+    &.badge-primary {
+        background-color: var(--primary-color);
+        color: var(--button-text-color);
+    }
+
+    &.badge-secondary {
+        background-color: var(--secondary-color);
+        color: var(--button-text-color);
+    }
+}
+
+// Restaurant Menu Specific
+.dish-block {
+    .price {
+        color: var(--primary-color);
+    }
+
+    .s-info {
+        background-color: var(--accent-color);
+        color: var(--button-text-color);
+    }
+}
+
+.menu-list-line {
+    border-bottom: 1px dotted var(--border-color);
+}
+
+// Gallery
+.gallery-item {
+    .gallery-overlay {
+        background-color: rgba(var(--secondary-color-rgb), 0.9);
+    }
+}
+
+// Testimonials
+.testimonial-block {
+    .quote-icon {
+        color: var(--primary-color);
+    }
+
+    .rating {
+        .fa-star {
+            color: var(--primary-color);
+        }
+    }
+}
+
+// Contact Info
+.contact-info {
+    .icon {
+        color: var(--primary-color);
+    }
+}
+
+// Social Links
+.social-links {
+    a {
+        background-color: var(--primary-color);
+        color: var(--button-text-color);
+
+        &:hover {
+            background-color: var(--button-hover-background-color);
+        }
+    }
+}
+
+// Utility classes with CSS custom properties
+.text-primary {
+    color: var(--primary-color);
+}
+
+.bg-primary {
+    background-color: var(--primary-color);
+}
+
+.border-primary {
+    border-color: var(--primary-color);
+}
+
+.text-secondary {
+    color: var(--secondary-color);
+}
+
+.bg-secondary {
+    background-color: var(--secondary-color);
+}
+
+.border-secondary {
+    border-color: var(--secondary-color);
+}
+
+// Additional utility classes
+.text-accent {
+    color: var(--accent-color);
+}
+
+.bg-accent {
+    background-color: var(--accent-color);
+}
+
+.border-accent {
+    border-color: var(--accent-color);
+}
+
+// Language Switcher with theme colors
+.language-switcher-wrapper {
+    .language-toggle {
+        border: none !important;
+        border-radius: 0 !important;
+        color: var(--menu-text-color);
+        background-color: transparent;
+        padding: 8px 15px;
+
+        &:hover,
+        &:focus {
+            background-color: transparent;
+            color: var(--menu-hover-color);
+            border: none !important;
+            box-shadow: none;
+        }
+    }
+
+    .language-menu {
+        background-color: var(--menu-background-color);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+        .language-item {
+            color: var(--menu-text-color);
+
+            &:hover {
+                background-color: rgba(var(--primary-color-rgb), 0.1);
+                color: var(--primary-color);
+            }
+        }
+    }
+}
+
+.language-switcher-list {
+    .language-link {
+        color: var(--menu-text-color);
+
+        &:hover {
+            background-color: rgba(var(--primary-color-rgb), 0.1);
+            color: var(--primary-color);
+        }
+    }
+}

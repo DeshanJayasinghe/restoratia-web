@@ -1,0 +1,8 @@
+{
+    "Restaurant Gallery": {"name": "Galeri Restoran", "description": "Foto restoran, makanan, dan suasana kami"},
+    "Food Gallery": {"name": "Galeri Makanan", "description": "Hidangan lezat dari menu kami"},
+    "Featured Gallery": {"name": "Galeri Unggulan", "description": "Momen terbaik kami yang diabadikan"},
+    "Special Events": {"name": "Acara Spesial", "description": "Perayaan dan acara khusus di restoran kami"},
+    "Our Chef Team": {"name": "Tim Chef Kami", "description": "Kenali para profesional kuliner berbakat kami"},
+    "Restaurant Ambiance": {"name": "Suasana Restoran", "description": "Rasakan atmosfer ruang makan kami"}
+}

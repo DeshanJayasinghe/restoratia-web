@@ -1,0 +1,9 @@
+{
+    "id": "botble/restoria",
+    "name": "Restoria",
+    "url": "https://botble.com",
+    "author": "Botble Technologies",
+    "description": "Restoria - Restaurant & Cafe HTML Template",
+    "version": "1.0.0",
+    "namespace": "Theme\\Restoria\\"
+}

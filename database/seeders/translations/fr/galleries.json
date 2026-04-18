@@ -1,0 +1,8 @@
+{
+    "Restaurant Gallery": {"name": "Galerie du restaurant", "description": "Photos de notre restaurant, cuisine et ambiance"},
+    "Food Gallery": {"name": "Galerie culinaire", "description": "Plats délicieux de notre menu"},
+    "Featured Gallery": {"name": "Galerie vedette", "description": "Nos meilleurs moments capturés"},
+    "Special Events": {"name": "Événements spéciaux", "description": "Célébrations et occasions spéciales dans notre restaurant"},
+    "Our Chef Team": {"name": "Notre équipe de chefs", "description": "Découvrez nos professionnels culinaires talentueux"},
+    "Restaurant Ambiance": {"name": "Ambiance du restaurant", "description": "Découvrez l'atmosphère de nos espaces de restauration"}
+}

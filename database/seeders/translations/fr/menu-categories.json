@@ -1,0 +1,6 @@
+{
+    "Appetizers": {"name": "Entrées", "description": "Commencez votre repas avec nos délicieuses entrées"},
+    "Main Dishes": {"name": "Plats principaux", "description": "Nos plats principaux signature préparés avec les meilleurs ingrédients"},
+    "Desserts": {"name": "Desserts", "description": "Des fins sucrées pour votre repas parfait"},
+    "Beverages": {"name": "Boissons", "description": "Boissons rafraîchissantes et vins fins"}
+}

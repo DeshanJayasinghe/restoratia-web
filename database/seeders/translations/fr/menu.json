@@ -1,0 +1,34 @@
+{
+    "main-menu": {
+        "name": "Menu principal",
+        "items": {
+            "Home": "Accueil",
+            "Main Homepage": "Page d'accueil principale",
+            "Standard Hero": "Héro standard",
+            "Video Hero": "Héro vidéo",
+            "Category Hero": "Héro catégorie",
+            "Rolling Images Hero": "Héro images défilantes",
+            "Menu": "Menu",
+            "Menu Style 1": "Style de menu 1",
+            "Menu Style 2": "Style de menu 2",
+            "Menu Style 3": "Style de menu 3",
+            "Menu Style 4": "Style de menu 4",
+            "Menu Style 5": "Style de menu 5",
+            "Menu Style 6": "Style de menu 6",
+            "Our Chefs": "Nos chefs",
+            "Pages": "Pages",
+            "About Us": "À propos",
+            "Reservation Style 1": "Style de réservation 1",
+            "Reservation Style 2": "Style de réservation 2",
+            "Reservation Style 3": "Style de réservation 3",
+            "Blog": "Blog",
+            "Blog Single": "Article de blog",
+            "Testimonials": "Témoignages",
+            "Photo Gallery": "Galerie photo",
+            "Gallery Single": "Galerie",
+            "Privacy Policy": "Politique de confidentialité",
+            "Terms of Service": "Conditions d'utilisation",
+            "Contact": "Contact"
+        }
+    }
+}
