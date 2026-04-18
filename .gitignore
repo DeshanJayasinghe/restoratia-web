@@ -83,3 +83,11 @@ coverage/
 
 # Docker
 docker-compose.override.yml
+
+# Project-specific runtime artifacts
+/database/database.sqlite
+/storage/debugbar/*
+!/storage/debugbar/.gitignore
+/storage/cache_keys.json
+/storage/installed
+/database/seeders/files/videos/
